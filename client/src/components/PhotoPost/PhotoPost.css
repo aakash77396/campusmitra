@@ -1,0 +1,133 @@
+/* General Styles for the PhotoPost Component */
+
+.photo-post {
+    width: 100%;
+    max-width: 400px;
+    margin: 20px auto;
+    border: 2px solid #1e293b;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    transition: transform 0.2s ease;
+}
+
+.photo-post:hover {
+    transform: translateY(-5px);
+}
+
+/* Header Styling */
+.photo-post-header {
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    background-color: #1e293b;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+}
+
+.profile-image-small {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    object-fit: cover;
+    margin-left: 10px;
+    margin-top: 20px;
+}
+
+.profile-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.photo-post-author {
+    font-size: 1rem;
+    font-weight: 600;
+    color: white;
+}
+
+.photo-post-timestamp {
+    font-size: 0.8rem;
+    font-weight: 300;
+    color: white;
+    margin-left: auto;
+    margin-right: 10px;
+}
+
+/* Image Styling */
+.photo-post-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Caption Styling */
+.photo-post-caption {
+    padding: 10px 15px;
+    font-size: 13px;
+    color: #f5f3f3;
+    word-wrap: break-word;
+    background-color: #1e293b;
+}
+
+/* Actions Section */
+.photo-post-actions {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 15px;
+    border-top: 1px solid #eee;
+    background-color: #1e293b;
+}
+
+.action-btn {
+    background-color: #1e293b;
+    border: 2px;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+    padding: 8px;
+    border-radius: 5px;
+}
+
+.action-btn:hover {
+    color: #007bff;
+    background-color: #16223b;
+}
+
+.liked {
+    color: #ff0000;
+}
+
+.saved {
+    color: #28a745;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .photo-post {
+        margin: 8px;
+    }
+
+    .photo-post-header,
+    .photo-post-caption {
+        padding: 8px 10px;
+        font-size: 12px;
+    }
+
+    .photo-post-actions {
+        padding: 8px 0;
+    }
+
+    .action-btn {
+        font-size: 14px;
+    }
+}

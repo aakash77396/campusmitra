@@ -1,0 +1,18 @@
+.upload-container {
+    padding: 20px;
+}
+
+.media-preview-slider {
+    display: flex;
+    overflow-x: auto;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.preview-img,
+.preview-video {
+    width: auto;
+    height: 300;
+    border-radius: 8px;
+    object-fit: cover;
+}
